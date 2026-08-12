@@ -262,7 +262,7 @@ INDEX_TEMPLATE = """
         </a>
         
         <a href="/business_demo" class="menu-item">
-            <h3>2. Business Logic Flow Flaw</h3>
+            <h3>2. Business Logic Flaw</h3>
             <p>Exploit integer calculations with negative values in the checkout pipeline to illicitly increase account balances.</p>
         </a>
 
